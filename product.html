@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang='ru'>
+<head>
+  <meta charset='utf-8'>
+  <title>Чек по товару</title>
+  <style>body{font-family: 'Roboto', 'DejaVu Sans', sans-serif;margin:40px;color:#333;}h1{font-size:24px;margin-bottom:16px;}.field{margin:8px 0;}.label{font-weight:bold;}</style>
+</head>
+<body>
+  <h1>Чек по товару</h1>
+  <div class='field'><span class='label'>Товар:</span> {{ product }}</div>
+  <div class='field'><span class='label'>Цена:</span> {{ price }} ₽</div>
+  <div class='field'><span class='label'>Количество:</span> {{ qty }}</div>
+  <div class='field'><span class='label'>Итого:</span> {{ (price | float) * (qty | int) }} ₽</div>
+</body>
+</html>
